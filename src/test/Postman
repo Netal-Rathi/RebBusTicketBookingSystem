@@ -1,0 +1,36 @@
+1) add login use :
+{
+  "userName": "sanika",
+  "password": "1234",
+  "email": "sanika@gmail.com",
+  "role": "USER"
+}
+
+2) add bus
+{
+  "busName": "Shivneri",
+  "busNo": "MH12-AB-1234",
+  "source": "Pune",
+  "destination": "Mumbai",
+  "fair": 250.0,
+  "totalSeats": 40,
+  "remaningSeats": 40
+}
+3)Book seat
+ {
+     "bus": {
+       "busId": 2
+     },
+     "user": {
+       "userId": 1
+     },
+     "noOfSeats": 2,
+     "passangerList": [
+       {
+         "name": "Prateek"
+       },
+       {
+         "name": "suhani"
+       }
+     ]
+   }
